@@ -1,6 +1,6 @@
 # obsidian-brain companion
 
-> **Companion to [`sweir1/obsidian-brain`](https://github.com/sweir1/obsidian-brain)** — see the [docs site](https://sweir1.github.io/obsidian-brain/plugin/) for setup walkthrough, the Dataview integration story, and security model.
+> **Companion to [`sweir1/obsidian-brain`](https://github.com/sweir1/obsidian-brain)** — see the [docs site](https://obsidianbrain.dev/plugin/) for setup walkthrough, the Dataview integration story, and security model.
 
 A small Obsidian plugin that exposes Obsidian's **live runtime state** (active editor, Dataview query results, Bases views) to the [`obsidian-brain`](https://github.com/sweir1/obsidian-brain) MCP server over a **localhost-only HTTP endpoint**.
 
